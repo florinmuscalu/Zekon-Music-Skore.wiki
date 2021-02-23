@@ -1,4 +1,4 @@
-## Appearcence
+## Appearance
 
 ```java
 public void setTrimLastLine(boolean trimLastLine)
