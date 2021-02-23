@@ -1,15 +1,20 @@
 # FM_Score
-```java
-public void ProgressReset()
-```
-```java
-public void ProgressAdvance()
-```
+
+## Appearcence
+
 ```java
 public void setTrimLastLine(boolean trimLastLine)
 ```
 ```java
 public boolean isTrimLastLine()
+```
+
+## Adding Elements
+```java
+public void ProgressReset()
+```
+```java
+public void ProgressAdvance()
 ```
 ```java
 public void ShowBoundingBoxes(@FM_BoundingBoxType int show)
