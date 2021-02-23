@@ -1,4 +1,3 @@
-# FM_Score API:
 ## Adding FM_Score to your layout
 ```xml
 <ro.florinm.FM_Score.FM_Score
@@ -75,14 +74,38 @@ public float getPaddingE()
 //  Get the left padding in px.
 ```
 ```java
+public void setPaddingVertical(float count)
+//  This function is setting the distance between the top of the component and the start of the first stave measured in distances between stave lines.
+//  Default is 5.
+
+public float getPaddingVertical()
+//  Get the distance between the top of the component and the start of the first stave in px.
+```
+```java
+public void setTrimLastRow(boolean trimLastLine)
+//  All rows are drawn completly across (from padding_left to width - padding_right).
+//  Use this method to decide if the last row be drawn completly across, or only as long as it needs to be, in order to accomodate all the notes.
+//  Default is false.
+
+public boolean isTrimLastRow()
+```
+```java
+public void setMultiRow(boolean multiRow)
+//  If set, when needed it will split the staves in multiple rows. Otherwise, it will try to cram all the notes on a single row. This may result in issues if there are too many notes.
+//  Default is false.
+
+public boolean isMultiRow()
+```
+```java
+public void setCenterVertical(boolean center)
+//  When set, the initial view will be centered on the center of the resulting musical score. If you only have one row, or a number of rows that do not cover the entire height of the component, the score will be vertically centered.
+//  Default is false.
+
+public boolean getCenterVertical()
+```
+```java
 public void setAlign(@FM_Align int align)
 public int getAlign()
-
-public void setTrimLastLine(boolean trimLastLine)
-public boolean isTrimLastLine()
-
-public void setCenterVertical(boolean center)
-public boolean getCenterVertical()
 
 public void setShowBrace(boolean showBrace)
 public boolean isShowBrace()
@@ -93,13 +116,7 @@ public boolean getStartBar()
 public void setEndBar(boolean b)
 public boolean getEndBar()
 
-public void setPaddingVertical(float count)
-public float getPaddingVertical()
-
 public void setNoteSpacing(float noteSpacing)
-
-public void setMultiLine(boolean multiLine)
-public boolean isMultiLine()
 
 public void ShowScore(int measures)
 ```
